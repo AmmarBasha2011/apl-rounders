@@ -1,0 +1,20 @@
+{
+  "name": "rounders",
+  "package": "rounders",
+  "version": "1.0.0",
+  "title": "مكتبة rounders للغة APL",
+  "description": "مكتبة rounders للغة APL. كلمات عربية للغة APL تلف حزمة rounders.",
+  "entry": "rounders_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rounders"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rounders"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rounders"
+}
